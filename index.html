@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f6f4ec">
+    <meta name="description" content="Take the scenic route with TYRO. Discover memorable road trips, beautiful places to stay, and room to explore at your own pace.">
+    <title>TYRO Journeys — Take the scenic route</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main>
+      <section class="hero" id="home" aria-label="Road trip journeys">
+        <header class="site-header">
+          <a class="wordmark" href="#home" aria-label="TYRO Journeys home">
+            <svg class="wordmark__icon" viewBox="0 0 48 48" aria-hidden="true">
+              <circle class="wordmark__sun" cx="31" cy="14" r="3"></circle>
+              <path class="wordmark__hills" d="m8 29 10-10 6 7 4-5 12 10"></path>
+              <path class="wordmark__road" d="M22 38c-3-3-2-5 1-7s4-5 0-8"></path>
+            </svg>
+            <span class="wordmark__text">TYRO<span>TAKE THE SCENIC ROUTE</span></span>
+          </a>
+
+          <nav class="main-nav" aria-label="Main navigation">
+            <a href="#destinations">Destinations</a>
+            <a href="#experiences">Road trips</a>
+            <a href="#stays">Places to stay</a>
+            <a href="#about">Our story</a>
+            <a href="#contact">Contact</a>
+          </nav>
+
+          <a class="header-cta" href="#contact">Plan your trip</a>
+        </header>
+
+        <div class="hero__visual">
+          <img
+            class="hero__image"
+            src="road.jpg"
+            alt="A winding road through forested hills beneath an orange autumn ridge"
+          >
+        </div>
+        <div class="hero-actions" role="group" aria-label="Plan your road trip">
+          <a class="hero-button hero-button--primary" href="#contact">Plan a trip</a>
+          <a class="hero-button hero-button--secondary" href="#experiences">Explore routes</a>
+        </div>
+      </section>
+
+      <section class="below-fold" id="destinations" aria-label="Discover road trip destinations">
+        <span id="experiences" class="anchor-target" aria-hidden="true"></span>
+        <span id="stays" class="anchor-target" aria-hidden="true"></span>
+        <p>GOOD ROADS. GREAT STORIES.</p>
+        <span>Find your next favorite place, one mile at a time.</span>
+      </section>
+
+      <section class="story-section" id="about" aria-labelledby="about-title">
+        <p class="eyebrow"><span class="eyebrow__line"></span> THE LONG WAY IS THE GOOD WAY</p>
+        <h2 id="about-title">Find your own road to <em>somewhere.</em></h2>
+        <p>
+          We believe the best journeys leave room for a few unexpected turns.
+          Discover scenic routes, welcoming places to stay, and the freedom to
+          explore at your own pace.
+        </p>
+      </section>
+
+      <section class="contact-section" id="contact" aria-labelledby="contact-title">
+        <p>YOUR NEXT JOURNEY STARTS HERE</p>
+        <h2 id="contact-title">Let’s take the <em>scenic route.</em></h2>
+        <span>Tell us where you’d like to go, and we’ll help you plan the way there.</span>
+      </section>
+    </main>
+  </body>
+</html>
